@@ -11,14 +11,21 @@ In the first part of the advent calendar (maybe we can call this the "AlgGeo Cal
 
 A sheaf $\mathcal{F}$ is a presheaf (obviously :D), with some additional requirements. Informally, a sheaf is a mapping of open sets to sets (or later as we see rings or groups) with the ability to "glue" functions together, and also the ability to "recognize" functions from small patches. Let $\{U_i\}_{i \in I}$ be an open cover of $U$. 
 
-Formally, for a sheaf it must hold that:
+Below, $f|_{V}$ is shorthand for the restriction $\operatorname{res}_{U,V}(f)$. Formally, a sheaf must satisfy two axioms.
+
+**Identity.** Sections that agree on every patch are equal: if $f, g \in \mathcal{F}(U)$, then
 
 $$
-\begin{aligned}
-\forall i \in I: \exists f_i \in \mathcal{F}(U_i) \text{ such that } f_i\vert_{U_i \cap U_j} = f_j\vert_{U_i \cap U_j} \text{ for all } i, j &\implies \text{ there exists a function } f \in \mathcal{F}(U) : \operatorname{res}_{U, U_i} f = f_i \text{ for all } i \in I. \\
-f, g \in \mathcal{F}(U) \text{ and } f\vert_{U, U_i} = g\vert_{U, U_i}  \text{ for all } i \in I &\implies f = g.
-\end{aligned}
+f|_{U_i} = g|_{U_i} \text{ for all } i \in I \implies f = g.
 $$
+
+**Gluing.** Sections that agree on the overlaps can be glued: for every family $f_i \in \mathcal{F}(U_i)$ with
+
+$$
+f_i|_{U_i \cap U_j} = f_j|_{U_i \cap U_j} \text{ for all } i, j \in I,
+$$
+
+there exists $f \in \mathcal{F}(U)$ with $f|_{U_i} = f_i$ for all $i \in I$.
 
 # Non-example
 
