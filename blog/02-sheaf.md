@@ -1,3 +1,8 @@
+---
+title: Day 2 - Sheaves
+publishDate: 2026-12-02
+---
+
 # Introduction
 
 In the first part of the advent calendar (maybe we can call this the "AlgGeo Calendar" ?? :D), we defined a __presheaf__. We also saw an example of a presheaf of constant functions. In this part we define a __sheaf__ and note that the previous example does not fit into that definition, without any modifications.

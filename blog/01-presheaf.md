@@ -1,3 +1,8 @@
+---
+title: Day 1 - Presheaves
+publishDate: 2026-12-01
+---
+
 # Introduction
 
 I thought that I could do a quick advent calendar style writeup of very introductory Algebraic Geometry. Every day, at least hopefully, I will write some new thing here.
