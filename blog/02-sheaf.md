@@ -31,7 +31,7 @@ there exists $f \in \mathcal{F}(U)$ with $f|_{U_i} = f_i$ for all $i \in I$.
 
 The presheaf from the previous part is not a sheaf, this can be found by considering that $X = (0, 1) \cup (1, 2)$ so a natural open cover is $U_1 = (0, 1), U_2 = (1, 2)$. 
 
-Then if we have a section $f_1(x) = 0, f_2(x) = 1, f_1 \in \mathcal{F}(U_1), f_2 \in \mathcal{F}(U_2)$, we can observe that $f_1 \neq f_2$. This fails the "gluing" axiom of the sheaf, since we cannot glue together the different patches to create a function (a section) on the whole space.
+Take the sections $f_1 = 0 \in \mathcal{F}(U_1)$ and $f_2 = 1 \in \mathcal{F}(U_2)$. Since $U_1 \cap U_2 = \emptyset$, they trivially agree on the overlap, so the gluing axiom demands a section $f \in \mathcal{F}(X)$ with $f|_{U_1} = 0$ and $f|_{U_2} = 1$. The only function doing this is $0$ on $(0, 1)$ and $1$ on $(1, 2)$, which is not constant, so it is not in $\mathcal{F}(X)$. The "gluing" axiom fails: the patches glue to a function, just not to a section.
 
 # Hope for the future?
 
