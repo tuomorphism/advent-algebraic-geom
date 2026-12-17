@@ -1,5 +1,5 @@
 ---
-title: Day 15 - Spectrum of the affine line
+title: Day 15 - Zarinski topology of the affine line
 publishDate: 2026-12-16
 ---
 
