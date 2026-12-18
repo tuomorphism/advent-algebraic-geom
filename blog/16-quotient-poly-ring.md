@@ -50,7 +50,7 @@ $$
 
 Therefore, the multiplication by any member of the quotient ring is absorbed to the image ideal $\pi(\mathfrak{p})$. The primality of the image ideal and properness of it follow similarly as to the other direction.
 
-Finally, we should note that the maps which are constructed from $\pi$ are truly inverses of each other. For brevity, let's just consider the direction where $\pi^{-1}(\pi{\mathfrak{p})) = \mathfrak{p}$ for every ideal $\mathfrak{p}$ of $R$ which contains ideal $I$. So first we show that for any element $p \in \mathfrak{p}$, we have that $\pi(p) \in \pi(\mathfrak{p})$ by definition, so then applying preimage, we obtain $p \in \pi^{-1}(\pi(\mathfrak{p}))$ which seems intuitive enough.
+Finally, we should note that the maps which are constructed from $\pi$ are truly inverses of each other. For brevity, let's just consider the direction where $\pi^{-1}(\pi(\mathfrak{p})) = \mathfrak{p}$ for every ideal $\mathfrak{p}$ of $R$ which contains ideal $I$. So first we show that for any element $p \in \mathfrak{p}$, we have that $\pi(p) \in \pi(\mathfrak{p})$ by definition, so then applying preimage, we obtain $p \in \pi^{-1}(\pi(\mathfrak{p}))$ which seems intuitive enough.
 
 The second direction, let $r \in \pi^{-1}(\pi(\mathfrak{p}))$. Then using the definition of an image, there must exist some $p \in \mathfrak{p}$ such that $\pi(p) = \pi(r) \iff \bar{p} = \bar{r}$. This means that $p - r \in I$ in the language of the ideal. Since $p \in \mathfrak{p}$ and $I \subseteq \mathfrak{p}$, we get that $r \in \mathfrak{p}$.
 
