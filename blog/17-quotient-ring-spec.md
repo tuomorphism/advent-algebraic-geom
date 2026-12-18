@@ -1,5 +1,5 @@
 ---
-title: "17 - Quotient ring spectrum"
+title: "Day 17 - Quotient ring spectrum"
 publishDate: 2026-12-18
 ---
 
